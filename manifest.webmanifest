@@ -1,0 +1,20 @@
+{
+  "name": "지금 어디부터? · 로데아트센터 우선순위 보드",
+  "short_name": "우선순위 보드",
+  "description": "공연장·연습실 스태프용 업무 우선순위 보드 시제품 (가짜 데이터)",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#26202e",
+  "theme_color": "#26202e",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "매니저 화면", "url": "./#manager"},
+    {"name": "직원 화면", "url": "./#staff"}
+  ]
+}
